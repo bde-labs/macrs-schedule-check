@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "macrs-schedule-check"
+version = "0.1.0"
+description = "Offline checker for synthetic IRS MACRS depreciation schedules, mid-quarter conventions, bonus rates, and Pub 946 tables."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+keywords = ["macrs", "depreciation", "pub-946", "real-estate", "accounting", "verification", "cli", "offline"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.scripts]
+macrs-schedule-check = "macrs_schedule_check.cli:main_cli"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/macrs-schedule-check"
+Repository = "https://github.com/bde-labs/macrs-schedule-check"
+Issues = "https://github.com/bde-labs/macrs-schedule-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["macrs_schedule_check*"]
+
+[tool.setuptools.package-data]
+macrs_schedule_check = ["rates.json"]
