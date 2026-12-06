@@ -1,0 +1,21 @@
+{"tax_year_end": "12-31", "properties": [
+{"id":"alloc-bad","purchase_price":"500000","allocation":{"method":"assessed","land_value":"80000","building_value":"320000"},"stated_building_basis":"500000","assets":[
+  {"asset_id":"bldg","class":"27.5","basis":"300000","sec179":"0","acquired_date":"2026-02-01","placed_in_service":"2026-03-10","bonus":{"stated_rate":"0","election":"none"},"method":"table","schedule":[]},
+  {"asset_id":"land","class":"land","basis":"100000","sec179":"0","acquired_date":"2026-02-01","placed_in_service":"2026-03-10","bonus":{"stated_rate":"0","election":"none"},"method":"table","schedule":[{"year":1,"stated_depreciation":"1000.00"}]}
+]},
+{"id":"mq-wrong","purchase_price":"50000","allocation":{"method":"assessed","land_value":"0","building_value":"1"},"stated_building_basis":"50000","assets":[
+  {"asset_id":"eq7","class":"7","basis":"20000","sec179":"0","acquired_date":"2027-01-05","placed_in_service":"2027-02-10","bonus":{"stated_rate":"0","election":"elect_out"},"method":"table","schedule":[{"year":1,"stated_depreciation":"2858.00"}]},
+  {"asset_id":"eq5","class":"5","basis":"30000","sec179":"0","acquired_date":"2027-10-05","placed_in_service":"2027-11-05","bonus":{"stated_rate":"0","election":"elect_out"},"method":"table","schedule":[{"year":1,"stated_depreciation":"6000.00"}]}
+]},
+{"id":"bonus-bad","purchase_price":"105000","allocation":{"method":"assessed","land_value":"0","building_value":"1"},"stated_building_basis":"105000","assets":[
+  {"asset_id":"early","class":"5","basis":"10000","sec179":"0","acquired_date":"2024-12-15","placed_in_service":"2025-03-01","bonus":{"stated_rate":"1.00","election":"none"},"method":"table","schedule":[]},
+  {"asset_id":"rental","class":"27.5","basis":"90000","sec179":"0","acquired_date":"2026-01-05","placed_in_service":"2026-04-01","bonus":{"stated_rate":"1.00","election":"none"},"method":"table","schedule":[]},
+  {"asset_id":"late","class":"7","basis":"5000","sec179":"0","acquired_date":"2024-12-15","placed_in_service":"2026-04-01","bonus":{"stated_rate":"0.40","election":"none"},"method":"table","schedule":[]}
+]},
+{"id":"mixed-39","purchase_price":"1000000","allocation":{"method":"assessed","land_value":"0","building_value":"1"},"stated_building_basis":"1000000","assets":[
+  {"asset_id":"shop","class":"39","basis":"1000000","sec179":"0","acquired_date":"2028-01-05","placed_in_service":"2028-01-15","bonus":{"stated_rate":"0","election":"none"},"method":"table","schedule":[{"year":1,"stated_depreciation":"24572.65"},{"year":2,"stated_depreciation":"25640.00"},{"year":3,"stated_depreciation":"25640.00"}]}
+]},
+{"id":"over-100","purchase_price":"100000","allocation":{"method":"assessed","land_value":"0","building_value":"1"},"stated_building_basis":"100000","assets":[
+  {"asset_id":"rig","class":"5","basis":"100000","sec179":"0","acquired_date":"2029-02-01","placed_in_service":"2029-02-10","bonus":{"stated_rate":"0","election":"elect_out"},"method":"table","schedule":[{"year":1,"stated_depreciation":"20000.00"},{"year":2,"stated_depreciation":"32000.00"},{"year":3,"stated_depreciation":"19200.00"},{"year":4,"stated_depreciation":"11520.00"},{"year":5,"stated_depreciation":"11520.00"},{"year":6,"stated_depreciation":"5770.00"}]}
+]}
+]}
